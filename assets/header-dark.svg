@@ -1,0 +1,49 @@
+<svg viewBox="0 0 840 162" width="840" height="162" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Anna Khmel — FPGA &amp; RTL Design, Embedded Systems">
+  <defs>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#21262d" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="161" rx="8" fill="#161b22" stroke="#30363d" />
+  <rect x="1" y="1" width="838" height="160" rx="8" fill="url(#dotGrid)" />
+  <path d="M14 14 h8 M14 14 v8 M826 14 h-8 M826 14 v8 M14 148 h8 M14 148 v-8 M826 148 h-8 M826 148 v-8" stroke="#30363d" stroke-width="1" fill="none" />
+
+  <text x="38" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.4" fill="#e6edf3">Anna Khmel</text>
+  <text x="38" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.3" fill="#8b949e">FPGA &amp; RTL DESIGN  ·  EMBEDDED SYSTEMS</text>
+  <line x1="38" y1="102" x2="352" y2="102" stroke="#30363d" stroke-width="1" />
+  <text x="38" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8b949e">VHDL  ·  RV32I  ·  STM32  ·  C / C++  ·  MINSK</text>
+
+  <g transform="translate(412, 22)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <line x1="36" y1="2" x2="36" y2="98" stroke="#30363d" stroke-dasharray="2 3" />
+    <line x1="122" y1="2" x2="122" y2="98" stroke="#30363d" stroke-dasharray="2 3" />
+    <line x1="208" y1="2" x2="208" y2="98" stroke="#30363d" stroke-dasharray="2 3" />
+    <line x1="294" y1="2" x2="294" y2="98" stroke="#30363d" stroke-dasharray="2 3" />
+    <line x1="380" y1="2" x2="380" y2="98" stroke="#30363d" stroke-dasharray="2 3" />
+
+    <text x="0" y="18" font-size="10" fill="#8b949e">CLK</text>
+    <path d="M36 21 L36 7 L79 7 L79 21 L122 21 L122 7 L165 7 L165 21 L208 21 L208 7 L251 7 L251 21 L294 21 L294 7 L337 7 L337 21 L380 21"
+          fill="none" stroke="#8b949e" stroke-width="1.35" stroke-linejoin="miter" />
+
+    <text x="0" y="55" font-size="10" fill="#8b949e">OP</text>
+    <path d="M36 51 L43 40 L115 40 L122 51 L115 62 L43 62 Z" fill="none" stroke="#8b949e" stroke-width="1.25" />
+    <text x="79" y="54.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#e6edf3">IF</text>
+
+    <path d="M122 51 L129 40 L201 40 L208 51 L201 62 L129 62 Z" fill="none" stroke="#8b949e" stroke-width="1.25" />
+    <text x="165" y="54.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#e6edf3">ID</text>
+
+    <path d="M208 51 L215 40 L287 40 L294 51 L287 62 L215 62 Z" fill="#1c2d42" stroke="#58a6ff" stroke-width="1.4" />
+    <text x="251" y="54.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#e6edf3">EX</text>
+
+    <path d="M294 51 L301 40 L373 40 L380 51 L373 62 L301 62 Z" fill="none" stroke="#8b949e" stroke-width="1.25" />
+    <text x="337" y="54.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#e6edf3">WB</text>
+
+    <text x="0" y="91" font-size="10" fill="#8b949e">WE</text>
+    <path d="M36 94 L294 94 L294 80 L380 80 L380 94"
+          fill="none" stroke="#58a6ff" stroke-width="1.5" stroke-linejoin="miter" />
+
+    <text x="79" y="114" text-anchor="middle" font-size="9" fill="#6e7681">1 Fetch</text>
+    <text x="165" y="114" text-anchor="middle" font-size="9" fill="#6e7681">2 Decode</text>
+    <text x="251" y="114" text-anchor="middle" font-size="9" fill="#8b949e">3 Execute</text>
+    <text x="337" y="114" text-anchor="middle" font-size="9" fill="#6e7681">4 Write Back</text>
+  </g>
+</svg>

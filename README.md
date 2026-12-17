@@ -1,8 +1,10 @@
-<h1 align="center">Anna Khmel</h1>
-
-<h3 align="center">
-RTL Design • Embedded Systems
-</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img alt="Anna Khmel — FPGA &amp; RTL Design, Embedded Systems" src="./assets/header-dark.svg" width="100%">
+  </picture>
+</p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/anna-khmel-08b2a739b/">
@@ -14,101 +16,76 @@ RTL Design • Embedded Systems
 </a>
 </p>
 
----
+<p align="center">
+  Computer Software Engineering student at <strong>BSUIR</strong> (Minsk) focused on digital hardware design and low-level embedded firmware — from VHDL processors and SRAM PUFs on Artix-7 to multi-IMU DMA acquisition pipelines on STM32.
+</p>
 
-## About Me
+## 🔹 Digital Hardware & FPGA
 
-Junior RTL design and embedded engineer, Computer Software Engineering student at **BSUIR** (Minsk).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hmeeeel/single_risc_v"><strong>Single-Cycle RISC-V Processor</strong></a>
+      <br/><br/>
+      Full <strong>RV32I</strong> base ISA in VHDL with a memory-mapped <strong>LFSR hardware accelerator</strong> and <strong>CoreMark</strong> benchmark port, simulated and synthesized in Vivado for Digilent Basys 3 (Artix-7).
+      <br/><br/>
+      <code>VHDL</code> <code>RV32I</code> <code>Artix-7</code> <code>Vivado</code> <code>CoreMark</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hmeeeel/fpga-vhdl-labs"><strong>FPGA Digital Design Labs &amp; SRAM PUF</strong></a>
+      <br/><br/>
+      Six progressive RTL designs on Basys 3: delay-annotated logic, 2R1W forwarding register file, FSMs, microprogrammed control units, and an <strong>8192-cell SRAM PUF</strong> with custom 115200 UART TX and JTAG capture automation.
+      <br/><br/>
+      <code>VHDL</code> <code>Vivado</code> <code>FSM</code> <code>SRAM PUF</code> <code>Tcl</code>
+    </td>
+  </tr>
+</table>
 
-I design digital hardware in VHDL and write firmware for microcontrollers. My projects include a single-cycle **RV32I core** on Basys 3 (Artix-7), an **STM32 steering-wheel simulator** on NUCLEO-F103RB, and a C++/WinAPI **USB access-control** tool with Arduino hardware authentication. I also write desktop and mobile software in C#/.NET and Java.
+## 🔹 Embedded Systems
 
-My interests include:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hmeeeel/stm32-gait-recorder"><strong>STM32 Multi-IMU Gait Recorder</strong></a>
+      <br/><br/>
+      4× MPU-6500/6050 on dual 400 kHz I²C + DMA (200 Hz DMP quaternions) and ADXL345 on SPI1 at 3200 Hz (FIFO + EXTI), with FatFs microSD binary logging (CRC-16, ~48 KB/s) and a 921.6k UART ring-buffer console.
+      <br/><br/>
+      <code>STM32F103</code> <code>C</code> <code>I2C / DMA</code> <code>SPI</code> <code>FatFs</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hmeeeel/arm_mocap"><strong>Dual-IMU Arm Motion Capture</strong></a>
+      <br/><br/>
+      Synchronous 200 Hz 6-axis DMP quaternion acquisition on STM32F103RB over dual I²C with CRC-framed binary telemetry and real-time Python 3D joint/elbow kinematics visualization.
+      <br/><br/>
+      <code>STM32F103</code> <code>MPU-6500</code> <code>DMP</code> <code>I2C</code> <code>Python</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hmeeeel/STM32-steering-wheel"><strong>STM32 Steering-Wheel Simulator</strong></a>
+      <br/><br/>
+      Analog joystick acquisition (<code>ADC1</code> + <code>DMA</code>) and <code>TIM3</code> PWM servo actuation on NUCLEO-F103RB paired with a Python ±540° steering kinematics model (17:1 ratio).
+      <br/><br/>
+      <code>STM32F103</code> <code>ADC / DMA</code> <code>PWM</code> <code>Python</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hmeeeel/win-usb-guard"><strong>USB Monitor &amp; Hardware Access Control</strong></a>
+      <br/><br/>
+      Native C++17 / Win32 API USB device monitoring and state control (CfgMgr32) paired with an <strong>Arduino Uno R3</strong> (ATmega328P) hardware authentication module over UART.
+      <br/><br/>
+      <code>C++17</code> <code>WinAPI</code> <code>ATmega328P</code> <code>UART</code>
+    </td>
+  </tr>
+</table>
 
-- RTL Design & FPGA
-- Microcontrollers & Firmware (STM32, Arduino)
-- Computer Architecture (RISC-V)
-- Systems Development (C++/WinAPI, C#/.NET)
+<details>
+<summary>Other software &amp; systems projects (WinAPI, .NET, Android)</summary>
+<br/>
 
----
+Low-level Windows systems labs ([`winapi-system-programming`](https://github.com/hmeeeel/winapi-system-programming): DLLs, process virtual memory, ACLs, multithreading), a custom C# unit-testing framework ([`dotnet-unit-testing-framework`](https://github.com/hmeeeel/dotnet-unit-testing-framework)), a software 3D renderer ([`3d-renderer`](https://github.com/hmeeeel/3d-renderer)), and an Android guide app ([`museum-guide-android`](https://github.com/hmeeeel/museum-guide-android)).
 
-## Current Focus
+</details>
 
-- Single-cycle RISC-V (RV32I) processor in VHDL with an LFSR accelerator
-- STM32 steering-wheel simulator on NUCLEO-F103RB (STM32CubeMX, STM32CubeIDE)
-- FPGA & digital design labs: FSMs, microprogrammed control units, timing analysis
-
----
-
-## Projects
-
-### Hardware & Embedded
-
-#### 🔹 Single-Cycle RISC-V Processor
-*Sep 2026 – present · [Project Link]()*
-
-Full **RV32I** base instruction set in VHDL with an **LFSR hardware accelerator** integrated via memory-mapped registers.
-
-**Stack:** VHDL • AMD Vivado • Basys 3 (Artix-7)
-
-#### 🔹 STM32 Steering-Wheel Simulator
-*Sep 2026 – present · [Project Link]()*
-
-A spring-return analog joystick emulates a car steering wheel on the **NUCLEO-F103RB** (STM32F103RBT6, Cortex-M3).
-
-**Stack:** STM32F103 (Cortex-M3) • STM32CubeMX • STM32CubeIDE
-
-#### 🔹 FPGA & Digital Design Labs
-*Feb 2026 – present · [Project Link]()*
-
-Combinational and sequential logic, delay models, memory devices, finite-state machines and microprogrammed control units — designed and simulated in Vivado, with timing-delay analysis.
-
-**Stack:** VHDL • AMD Vivado
-
-#### 🔹 USB Device Monitoring & Access Control
-*Oct 2025 – Dec 2025 · [Project Link]()*
-
-Windows application that detects USB connect/disconnect in real time, reads device metadata via CfgMgr32 and enables/disables devices (administrator rights). Hardware authentication module on **Arduino Uno R3** communicating with the app over a COM port.
-
-**Stack:** C++17 • WinAPI • Arduino Uno R3 (ATmega328P)
-
-### Software
-
-#### 🔸 Test Automation Framework
-*Feb 2026 – May 2026 · [Project Link]()*
-
-xUnit-style framework built from scratch: attribute-based test discovery, setup/teardown with shared context, async and parameterized tests, delegate-based filtering, timeouts, and expression-tree assertions that print operand values on failure.
-
-**Stack:** C# • .NET
-
-#### 🔸 Software 3D Renderer
-*Feb 2026 – May 2026 · [Project Link]()*
-
-Rasterization pipeline from scratch: OBJ parser, coordinate-space transforms, triangle rasterization, Z-buffer, backface culling, Lambert lighting, Phong shading, perspective-correct interpolation, diffuse / normal / specular maps.
-
-**Stack:** C# • Avalonia
-
-#### 🔸 Android Tourist Guide
-*Feb 2026 – May 2026 · [Project Link]()*
-
-MVVM + Repository app for browsing tourist routes: detail screens, likes and reviews unlocked after route completion, Yandex MapKit, admin panel with moderation, statistics and analytics. Backend migrated from Firebase to Supabase; database with 40 tables, triggers, stored procedures and views.
-
-**Stack:** Java • Android • Supabase (PostgreSQL)
-
-#### 🔸 Vector Graphics Editor with Plugins
-*Jan 2025 – May 2025 · [Project Link]()*
-
-Editor for drawing lines, rectangles, ellipses, polylines and polygons with live preview, undo/redo and file serialization. New shapes (e.g., Trapezoid) are loaded at runtime from separate .dll plugins without changing existing code.
-
-**Stack:** C# • WPF
-
-#### 🔸 Messenger
-*Feb 2024 – May 2024 · [Project Link]()*
-
-Client-server messenger for Windows using the .NET Framework's built-in WebSocket support.
-
-**Stack:** C# • .NET Framework • WebSocket
-
----
 
 ## Tech Stack
 
@@ -116,13 +93,13 @@ Client-server messenger for Windows using the .NET Framework's built-in WebSocke
 
 VHDL • AMD Vivado • Basys 3 (Artix-7) • RTL Design • Simulation • Synthesis • FSM • Microprogrammed Control • RISC-V RV32I
 
-### Microcontrollers
+### Embedded
 
-STM32F103 (Cortex-M3) • NUCLEO-F103RB • STM32CubeMX • STM32CubeIDE • Arduino Uno (ATmega328P) • Arduino IDE
+C • STM32F103 (Cortex-M3) • HAL / DMA / I²C / SPI / UART / TIM • FatFs • STM32CubeMX • STM32CubeIDE • Arduino (ATmega328P)
 
 ### Software & APIs
 
-.NET • WinAPI • WPF • WinForms • Avalonia
+C++17 • Win32 API • Python (telemetry, validation, JTAG/Tcl automation) • C# / .NET (WPF, Avalonia)
 
 ---
 
@@ -131,4 +108,4 @@ STM32F103 (Cortex-M3) • NUCLEO-F103RB • STM32CubeMX • STM32CubeIDE • Ard
 **Bachelor of Engineering, Computer Software Engineering** (2023 – present)<br>
 Belarusian State University of Informatics and Radioelectronics, Minsk — Faculty of Computer Systems and Networks
 
-**Languages:** Belarusian • Russian • English
+**Languages:** • Belarusian • Russian • English
