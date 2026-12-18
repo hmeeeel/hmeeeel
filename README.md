@@ -114,7 +114,7 @@ Low-level Windows systems labs ([`winapi-system-programming`](https://github.com
   </picture>
 </p>
 
-<sub>RTL Design • Simulation • Synthesis • FSM • Microprogrammed Control</sub>
+RTL Design • Simulation • Synthesis • FSM • Microprogrammed Control
 
 ### Embedded
 
@@ -141,7 +141,7 @@ Low-level Windows systems labs ([`winapi-system-programming`](https://github.com
   </picture>
 </p>
 
-<sub>HAL / DMA / I²C / SPI / UART / TIM • FatFs • STM32CubeMX • STM32CubeIDE • ATmega328P</sub>
+HAL / DMA / I²C / SPI / UART / TIM • FatFs • STM32CubeMX • STM32CubeIDE • ATmega328P
 
 ### Software & APIs
 
@@ -168,7 +168,7 @@ Low-level Windows systems labs ([`winapi-system-programming`](https://github.com
   </picture>
 </p>
 
-<sub>WPF • Avalonia • Telemetry & Validation • JTAG / Tcl Automation</sub>
+WPF • Avalonia • Telemetry & Validation • JTAG / Tcl Automation
 
 ---
 
