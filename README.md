@@ -91,15 +91,84 @@ Low-level Windows systems labs ([`winapi-system-programming`](https://github.com
 
 ### Digital Design & FPGA
 
-VHDL • AMD Vivado • Basys 3 (Artix-7) • RTL Design • Simulation • Synthesis • FSM • Microprogrammed Control • RISC-V RV32I
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/VHDL-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThBNkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMS41Ii8%2BPHBhdGggZD0iTTkgMXY1TTE1IDF2NU05IDE4djVNMTUgMTh2NU0xIDloNU0xIDE1aDVNMTggOWg1TTE4IDE1aDUiLz48L3N2Zz4%3D">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/VHDL-eaeef2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDk2OURBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMS41Ii8%2BPHBhdGggZD0iTTkgMXY1TTE1IDF2NU05IDE4djVNMTUgMTh2NU0xIDloNU0xIDE1aDVNMTggOWg1TTE4IDE1aDUiLz48L3N2Zz4%3D">
+    <img src="https://img.shields.io/badge/VHDL-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThBNkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMS41Ii8%2BPHBhdGggZD0iTTkgMXY1TTE1IDF2NU05IDE4djVNMTUgMTh2NU0xIDloNU0xIDE1aDVNMTggOWg1TTE4IDE1aDUiLz48L3N2Zz4%3D" alt="VHDL" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AMD_Vivado-161b22?style=for-the-badge&logo=amd&logoColor=ED1C24">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/AMD_Vivado-eaeef2?style=for-the-badge&logo=amd&logoColor=D91E18">
+    <img src="https://img.shields.io/badge/AMD_Vivado-161b22?style=for-the-badge&logo=amd&logoColor=ED1C24" alt="AMD Vivado" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Basys_3_%C2%B7_Artix--7-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzlDMEZGIiBzdHJva2Utd2lkdGg9IjEuOSI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIxNCIgeT0iMyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIzIiB5PSIxNCIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIxNCIgeT0iMTQiIHdpZHRoPSI3IiBoZWlnaHQ9IjciIHJ4PSIxIi8%2BPHBhdGggZD0iTTEwIDYuNWg0TTEwIDE3LjVoNE02LjUgMTB2NE0xNy41IDEwdjQiLz48L3N2Zz4%3D">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Basys_3_%C2%B7_Artix--7-eaeef2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDU1MEFFIiBzdHJva2Utd2lkdGg9IjEuOSI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIxNCIgeT0iMyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIzIiB5PSIxNCIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIxNCIgeT0iMTQiIHdpZHRoPSI3IiBoZWlnaHQ9IjciIHJ4PSIxIi8%2BPHBhdGggZD0iTTEwIDYuNWg0TTEwIDE3LjVoNE02LjUgMTB2NE0xNy41IDEwdjQiLz48L3N2Zz4%3D">
+    <img src="https://img.shields.io/badge/Basys_3_%C2%B7_Artix--7-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzlDMEZGIiBzdHJva2Utd2lkdGg9IjEuOSI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIxNCIgeT0iMyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIzIiB5PSIxNCIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48cmVjdCB4PSIxNCIgeT0iMTQiIHdpZHRoPSI3IiBoZWlnaHQ9IjciIHJ4PSIxIi8%2BPHBhdGggZD0iTTEwIDYuNWg0TTEwIDE3LjVoNE02LjUgMTB2NE0xNy41IDEwdjQiLz48L3N2Zz4%3D" alt="Basys 3 (Artix-7)" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RISC--V_RV32I-161b22?style=for-the-badge&logo=riscv&logoColor=F5B700">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/RISC--V_RV32I-eaeef2?style=for-the-badge&logo=riscv&logoColor=283272">
+    <img src="https://img.shields.io/badge/RISC--V_RV32I-161b22?style=for-the-badge&logo=riscv&logoColor=F5B700" alt="RISC-V RV32I" />
+  </picture>
+</p>
+
+<sub>RTL Design • Simulation • Synthesis • FSM • Microprogrammed Control</sub>
 
 ### Embedded
 
-C • STM32F103 (Cortex-M3) • HAL / DMA / I²C / SPI / UART / TIM • FatFs • STM32CubeMX • STM32CubeIDE • Arduino (ATmega328P)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C-eaeef2?style=for-the-badge&logo=c&logoColor=00599C">
+    <img src="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/STM32F103-161b22?style=for-the-badge&logo=stmicroelectronics&logoColor=3BB4E5">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/STM32F103-eaeef2?style=for-the-badge&logo=stmicroelectronics&logoColor=03234B">
+    <img src="https://img.shields.io/badge/STM32F103-161b22?style=for-the-badge&logo=stmicroelectronics&logoColor=3BB4E5" alt="STM32F103" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cortex--M3-161b22?style=for-the-badge&logo=arm&logoColor=00B4D8">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Cortex--M3-eaeef2?style=for-the-badge&logo=arm&logoColor=007396">
+    <img src="https://img.shields.io/badge/Cortex--M3-161b22?style=for-the-badge&logo=arm&logoColor=00B4D8" alt="Arm Cortex-M3" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Arduino-161b22?style=for-the-badge&logo=arduino&logoColor=00B5AD">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Arduino-eaeef2?style=for-the-badge&logo=arduino&logoColor=00878F">
+    <img src="https://img.shields.io/badge/Arduino-161b22?style=for-the-badge&logo=arduino&logoColor=00B5AD" alt="Arduino" />
+  </picture>
+</p>
+
+<sub>HAL / DMA / I²C / SPI / UART / TIM • FatFs • STM32CubeMX • STM32CubeIDE • ATmega328P</sub>
 
 ### Software & APIs
 
-C++17 • Win32 API • Python (telemetry, validation, JTAG/Tcl automation) • C# / .NET (WPF, Avalonia)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B17-161b22?style=for-the-badge&logo=cplusplus&logoColor=659AD2">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C%2B%2B17-eaeef2?style=for-the-badge&logo=cplusplus&logoColor=00599C">
+    <img src="https://img.shields.io/badge/C%2B%2B17-161b22?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++17" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Win32_API-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTIgMy41TDExIDIuMlYxMUgyWk0xMi41IDJMMjIgLjdWMTFoLTkuNVpNMiAxMi41aDl2OC44TDIgMjBabTEwLjUgMEgyMnYxMC4zbC05LjUtMS4zWiIvPjwvc3ZnPg%3D%3D">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Win32_API-eaeef2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwNzhENCI%2BPHBhdGggZD0iTTIgMy41TDExIDIuMlYxMUgyWk0xMi41IDJMMjIgLjdWMTFoLTkuNVpNMiAxMi41aDl2OC44TDIgMjBabTEwLjUgMEgyMnYxMC4zbC05LjUtMS4zWiIvPjwvc3ZnPg%3D%3D">
+    <img src="https://img.shields.io/badge/Win32_API-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTIgMy41TDExIDIuMlYxMUgyWk0xMi41IDJMMjIgLjdWMTFoLTkuNVpNMiAxMi41aDl2OC44TDIgMjBabTEwLjUgMEgyMnYxMC4zbC05LjUtMS4zWiIvPjwvc3ZnPg%3D%3D" alt="Win32 API" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-eaeef2?style=for-the-badge&logo=python&logoColor=3776AB">
+    <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%23_%2F_.NET-161b22?style=for-the-badge&logo=dotnet&logoColor=A78BFA">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C%23_%2F_.NET-eaeef2?style=for-the-badge&logo=dotnet&logoColor=512BD4">
+    <img src="https://img.shields.io/badge/C%23_%2F_.NET-161b22?style=for-the-badge&logo=dotnet&logoColor=A78BFA" alt="C# / .NET" />
+  </picture>
+</p>
+
+<sub>WPF • Avalonia • Telemetry & Validation • JTAG / Tcl Automation</sub>
 
 ---
 
