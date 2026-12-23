@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  Computer Software Engineering student at <strong>BSUIR</strong> (Minsk) focused on digital hardware design and low-level embedded firmware — from VHDL processors and SRAM PUFs on Artix-7 to multi-IMU DMA acquisition pipelines on STM32.
+  RTL Engineer focused on digital hardware design and low-level embedded firmware — from VHDL processors and SRAM PUFs on Artix-7 to multi-IMU DMA acquisition pipelines on STM32.
 </p>
 
 ## 🔹 Digital Hardware & FPGA
