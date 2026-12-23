@@ -174,7 +174,7 @@ WPF • Avalonia • Telemetry & Validation • JTAG / Tcl Automation
 
 ## Education
 
-**Bachelor of Engineering, Computer Software Engineering** (2023 – present)<br>
+**Bachelor of Engineering, Computer Software Engineering**<br>
 Belarusian State University of Informatics and Radioelectronics, Minsk — Faculty of Computer Systems and Networks
 
 **Languages:** • Belarusian • Russian • English
